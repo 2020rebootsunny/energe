@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>지쿱 디엘릭서 레드 | 생기 에너지 부스터</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Noto Sans KR', sans-serif; word-break: keep-all; background-color: #fff; }
+        .font-serif { font-family: 'Playfair Display', serif; }
+        .bg-brand-red { background-color: #E30613; }
+        .text-brand-red { color: #E30613; }
+        
+        /* 모바일 최적화 여백 시스템 */
+        .section-padding { padding: 80px 24px; }
+        @media (min-width: 768px) {
+            .section-padding { padding: 120px 40px; }
+        }
+
+        .sticky-btn { position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%); z-index: 100; width: 92%; max-width: 500px; }
+        img { max-width: 100%; height: auto; display: block; margin: 0 auto; }
+        
+        /* 애니메이션 */
+        .fade-in { opacity: 0; transform: translateY(30px); transition: all 0.9s cubic-bezier(0.22, 1, 0.36, 1); }
+        .fade-in.visible { opacity: 1; transform: translateY(0); }
+        
+        /* 정보 섹션 탭 스타일 */
+        .info-content { display: none; }
+        .info-content.active { display: block; animation: fadeIn 0.6s ease; }
+        @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+
+        /* 모바일 텍스트 밸런스 */
+        .mobile-title { font-size: 1.875rem; line-height: 1.3; font-weight: 800; }
+        @media (min-width: 768px) { .mobile-title { font-size: 3.5rem; } }
+    </style>
+</head>
+<body class="text-gray-900 overflow-x-hidden">
+
+    <!-- [Page 1: 인트로] -->
+    <header class="relative w-full min-h-[95vh] flex flex-col items-center justify-center text-center bg-gray-50 py-16">
+        <div class="z-10 px-6 mb-12">
+            <p class="text-brand-red font-bold tracking-[0.2em] mb-4 uppercase text-sm">The Elixir Red</p>
+            <h1 class="mobile-title mb-6">
+                카페인 수혈은 이제 그만,<br>
+                <span class="text-brand-red">레드 에너지</span>로 채우다
+            </h1>
+            <p class="text-lg md:text-2xl text-gray-500 font-light">지쿱 디엘릭서 레드 : 나를 위한 활력 묘약</p>
+        </div>
+        <div class="w-full max-w-4xl px-6 fade-in">
+            <img src="images/레드2.jpg" alt="디엘릭서 레드 대표 이미지" class="rounded-[2.5rem] shadow-2xl">
+        </div>
+    </header>
+
+    <!-- [Page 2: 문제 제기] -->
+    <section class="section-padding bg-white text-center">
+        <div class="max-w-2xl mx-auto fade-in">
+            <h2 class="text-2xl md:text-4xl font-bold mb-12 leading-snug">
+                오늘도 커피 3잔으로<br>간신히 버티고 계신가요?
+            </h2>
+            <div class="grid grid-cols-1 gap-5 mb-14">
+                <div class="flex items-center p-7 border border-gray-100 rounded-3xl bg-gray-50 text-left">
+                    <span class="text-4xl mr-5">😫</span>
+                    <p class="text-lg leading-tight text-gray-700">자도 자도 가시지 않는<br><b class="text-gray-900">만성 피로</b></p>
+                </div>
+                <div class="flex items-center p-7 border border-gray-100 rounded-3xl bg-gray-50 text-left">
+                    <span class="text-4xl mr-5">🌚</span>
+                    <p class="text-lg leading-tight text-gray-700">화장으로도 안 가려지는<br><b class="text-gray-900">칙칙한 안색</b></p>
+                </div>
+                <div class="flex items-center p-7 border border-gray-100 rounded-3xl bg-gray-50 text-left">
+                    <span class="text-4xl mr-5">🔋</span>
+                    <p class="text-lg leading-tight text-gray-700">오후 3시만 되면<br><b class="text-gray-900">방전되는 체력</b></p>
+                </div>
+            </div>
+            <p class="text-lg md:text-xl text-gray-600 leading-loose">
+                카페인으로 억지로 깨우는 에너지는 가짜입니다.<br>
+                이제 세포부터 건강하게 채우는<br><b>진짜 활력</b>이 필요할 때입니다.
+            </p>
+        </div>
+    </section>
+
+    <!-- [Page 3: 솔루션] -->
+    <section class="bg-gray-50 py-20 md:py-32">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <img src="images/레드1.jpg" alt="제품 누끼 이미지" class="rounded-[3rem] shadow-xl mb-16">
+            <div class="fade-in">
+                <h3 class="text-2xl md:text-4xl font-bold mb-8 leading-tight">어떻게든 해내는 여자들의<br>시크릿 아이템</h3>
+                <img src="images/레드3.jpg" alt="제품 특징 요약" class="mt-10 rounded-3xl">
+            </div>
+        </div>
+    </section>
+
+    <!-- [Page 4: Point 01] -->
+    <section class="section-padding">
+        <div class="max-w-4xl mx-auto">
+            <div class="text-center mb-16 fade-in">
+                <span class="text-brand-red font-bold uppercase tracking-widest text-xs">Point 01</span>
+                <h2 class="text-3xl md:text-5xl font-extrabold mt-4">엄선한 유기농<br>파이토 뉴트리언트</h2>
+                <p class="text-gray-500 mt-6 text-base md:text-xl px-2">식물이 스스로를 보호하기 위해 만들어내는<br>신비로운 생리활성물질</p>
+            </div>
+            <img src="images/레드4.jpg" alt="성분 설명 1" class="mb-14 rounded-[2rem] shadow-sm">
+            
+            <div class="space-y-16">
+                <div class="fade-in px-2">
+                    <h4 class="text-2xl font-bold mb-4 font-serif text-gray-900">True Organic</h4>
+                    <p class="text-gray-600 leading-relaxed mb-8 text-lg">
+                        3년 이상 농약과 화학비료를 일절 사용하지 않은 건강한 땅에서 자라야 진짜 유기농입니다.
+                    </p>
+                    <img src="images/레드5.jpg" alt="유기농 인증" class="rounded-3xl">
+                </div>
+                <div class="fade-in px-2">
+                    <h4 class="text-2xl font-bold mb-4 font-serif text-gray-900">Infrared Drying</h4>
+                    <p class="text-gray-600 leading-relaxed mb-8 text-lg">
+                        핵심 영양을 지키기 위해 뜨거운 열 대신<br><b>원적외선 저온건조 공법</b>을 선택했습니다.
+                    </p>
+                    <img src="images/레드6.jpg" alt="공법 설명" class="rounded-3xl shadow-md border border-gray-100">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- [Page 5: Point 02] -->
+    <section class="section-padding bg-red-50">
+        <div class="max-w-4xl mx-auto text-center px-2">
+            <div class="mb-16 fade-in">
+                <span class="text-brand-red font-bold uppercase tracking-widest text-xs">Point 02</span>
+                <h2 class="text-3xl md:text-5xl font-extrabold mt-4">유기농 ABC 분말 함유</h2>
+                <p class="text-gray-600 mt-6 text-base md:text-xl">사과, 비트, 당근의 황금 비율</p>
+            </div>
+            <img src="images/레드7.jpg" alt="ABC 주스 성분" class="rounded-[2.5rem] shadow-2xl">
+        </div>
+    </section>
+
+    <!-- [Page 6: Point 03] -->
+    <section class="section-padding">
+        <div class="max-w-4xl mx-auto">
+            <div class="text-center mb-16 fade-in px-2">
+                <span class="text-brand-red font-bold uppercase tracking-widest text-xs">Point 03</span>
+                <h2 class="text-3xl md:text-5xl font-extrabold mt-4">압도적인 활력,<br>비타민B군 고함량</h2>
+                <p class="text-gray-600 mt-6 text-base md:text-xl">일일 권장량 최대 4,167% 함유</p>
+            </div>
+            <img src="images/레드8.jpg" alt="함량 그래프" class="rounded-3xl border border-gray-100 shadow-sm">
+            <p class="text-center text-xs text-gray-400 mt-8">* 일일 권장 섭취량 기준 수치입니다.</p>
+        </div>
+    </section>
+
+    <!-- [Page 7: Point 04] -->
+    <section class="section-padding bg-gray-900 text-white">
+        <div class="max-w-4xl mx-auto px-2">
+            <div class="text-center mb-16 fade-in">
+                <span class="text-red-500 font-bold uppercase tracking-widest text-xs">Point 04</span>
+                <h2 class="text-3xl md:text-5xl font-extrabold mt-4">이너뷰티까지 완벽하게</h2>
+                <p class="text-gray-400 mt-6 text-base md:text-xl">에너지 부스팅은 기본, 생기 케어까지</p>
+            </div>
+            <img src="images/레드9.jpg" alt="이너뷰티 성분" class="rounded-[2.5rem] shadow-2xl filter brightness-110">
+        </div>
+    </section>
+
+    <!-- [Page 8: Safety] -->
+    <section class="section-padding bg-white">
+        <div class="max-w-4xl mx-auto text-center px-2">
+            <div class="mb-16 fade-in">
+                <span class="text-brand-red font-bold uppercase tracking-widest text-xs">Point 05</span>
+                <h2 class="text-3xl md:text-5xl font-extrabold mt-4">걱정 성분 무첨가, 4-FREE</h2>
+                <p class="text-gray-600 mt-6 text-base md:text-xl">매일 마셔도 안심할 수 있도록</p>
+            </div>
+            <img src="images/레드10.jpg" alt="무첨가 이미지" class="max-w-xs mx-auto">
+        </div>
+    </section>
+
+    <!-- [Page 9: How to use] -->
+    <section class="section-padding bg-gray-50">
+        <div class="max-w-4xl mx-auto">
+            <div class="text-center mb-16 fade-in px-2">
+                <span class="text-brand-red font-bold uppercase tracking-widest text-xs">How to use</span>
+                <h2 class="text-3xl md:text-5xl font-extrabold mt-4">나만의 묘약,<br>맛있게 즐기는 루틴</h2>
+            </div>
+            <div class="bg-white p-7 md:p-14 rounded-[3rem] shadow-xl">
+                <img src="images/섭취방법.jpg" alt="섭취 가이드" class="rounded-3xl mb-12">
+                <div class="space-y-6">
+                    <div class="p-8 bg-red-50 rounded-[2rem]">
+                        <p class="font-bold text-brand-red mb-3 text-lg">💡 섭취 팁</p>
+                        <p class="text-base md:text-lg text-gray-700 leading-relaxed">
+                            디엘릭서 레드는 <b>식후 섭취</b>를 권장합니다. 탄산수나 얼음에 타서 <b>과일에이드</b>처럼 즐기세요!
+                        </p>
+                    </div>
+                    <div class="p-8 bg-gray-100 rounded-[2rem]">
+                        <p class="font-bold text-gray-800 mb-3 text-lg">💧 주의사항</p>
+                        <p class="text-base md:text-lg text-gray-600 leading-relaxed text-sm">
+                            천연 카페인이 함유되어 있어 카페인 민감자는 섭취에 주의해주시기 바랍니다.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- [Page 10: 제조사] -->
+    <section class="section-padding bg-white">
+        <div class="max-w-4xl mx-auto">
+            <div class="text-center mb-16 fade-in px-2">
+                <span class="text-gray-400 font-bold uppercase tracking-widest text-xs text-sm">Global Standard</span>
+                <h2 class="text-3xl md:text-5xl font-extrabold mt-4">믿을 수 있는 기술력,<br>제너럴바이오</h2>
+            </div>
+            <div class="relative overflow-hidden rounded-[3rem] shadow-2xl mb-12">
+                <img src="images/제너럴바이오.jpg" alt="제조시설" class="w-full h-auto">
+                <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/10 to-transparent flex items-end p-10">
+                    <p class="text-white text-base md:text-xl font-light leading-relaxed">
+                        전북 남원의 쾌적한 환경 속에 위치한 <b>GMP 인증 시설</b>에서 모든 과정을 정직하게 관리합니다.
+                    </p>
+                </div>
+            </div>
+            <div class="grid grid-cols-3 gap-4 text-center">
+                <div class="py-7 border-r border-gray-100">
+                    <p class="text-brand-red font-black text-2xl md:text-4xl">GMP</p>
+                    <p class="text-[10px] text-gray-400 mt-2 uppercase tracking-tighter">Quality</p>
+                </div>
+                <div class="py-7 border-r border-gray-100">
+                    <p class="text-brand-red font-black text-2xl md:text-4xl">ISO</p>
+                    <p class="text-[10px] text-gray-400 mt-2 uppercase tracking-tighter">System</p>
+                </div>
+                <div class="py-7">
+                    <p class="text-brand-red font-black text-2xl md:text-4xl">VEGAN</p>
+                    <p class="text-[10px] text-gray-400 mt-2 uppercase tracking-tighter">Certified</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- [Page 11: 상세 정보 토글] -->
+    <section class="py-20 bg-gray-50 border-t border-b border-gray-100">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <h3 class="text-xl md:text-3xl font-bold mb-12 text-gray-800">상세 정보가 궁금하신가요?</h3>
+            <div class="flex flex-col gap-4 max-w-sm mx-auto">
+                <button onclick="toggleInfo('detail')" class="bg-white text-gray-700 border border-gray-200 py-6 rounded-2xl font-bold hover:bg-gray-100 transition shadow-sm active:scale-95 text-lg">
+                    제품 상세 정보 보기
+                </button>
+                <button onclick="toggleInfo('shipping')" class="bg-white text-gray-700 border border-gray-200 py-6 rounded-2xl font-bold hover:bg-gray-100 transition shadow-sm active:scale-95 text-lg">
+                    배송/교환/반품 안내
+                </button>
+            </div>
+            
+            <div class="mt-14">
+                <div id="info-detail" class="info-content">
+                    <img src="images/제품상세.jpg" alt="제품상세" class="rounded-3xl shadow-lg border border-gray-200">
+                </div>
+                <div id="info-shipping" class="info-content">
+                    <img src="images/베송교환반품.jpg" alt="안내" class="rounded-3xl shadow-lg border border-gray-200">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- [Page 12: CTA] -->
+    <section class="section-padding bg-brand-red text-white text-center">
+        <div class="max-w-2xl mx-auto fade-in px-2">
+            <h2 class="text-3xl md:text-5xl font-black mb-10 leading-tight">내일의 생기,<br>오늘 한 포로 결정하세요.</h2>
+            <p class="text-lg md:text-2xl opacity-90 mb-14">지금 바로 당신만을 위한<br>붉은 묘약을 만나보세요.</p>
+            <div class="bg-white p-4 rounded-[3rem] shadow-2xl inline-block w-full max-w-sm">
+                <img src="images/레드1.jpg" class="rounded-[2.5rem] mb-8" alt="구매하기">
+                <a href="https://vcshop.gcoop.com/kr/nonMemberOrder?no=7KOy22Wj" target="_blank" class="block bg-brand-red text-white w-full py-6 rounded-[2rem] font-bold text-2xl hover:bg-red-700 transition transform active:scale-95">
+                    회원가 구매하기
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 푸터 -->
+    <footer class="bg-gray-100 py-20 text-center px-6">
+        <div class="max-w-4xl mx-auto leading-relaxed">
+            <p class="mb-4 text-gray-500 font-bold text-sm">지쿱 디엘릭서 레드 공식 판매처</p>
+            <p class="text-[11px] text-gray-400 mb-1">제품명: 지쿱 디엘릭서 레드 | 유통판매원: 제너럴바이오(주)</p>
+            <p class="text-[11px] text-gray-400">제조원: (주)희망그린식품 | 본 페이지는 공식 몰로 연결됩니다.</p>
+            <p class="mt-10 font-bold uppercase tracking-widest text-[10px] text-gray-300">Copyright © GCOOP. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- 하단 고정 버튼 (모바일 전용) -->
+    <div class="sticky-btn md:hidden">
+        <a href="https://vcshop.gcoop.com/kr/nonMemberOrder?no=7KOy22Wj" target="_blank" class="block bg-brand-red text-white w-full py-5 rounded-full font-bold text-xl shadow-2xl active:scale-95 transition text-center border-2 border-white/20">
+            지금 바로 생기 충전하기
+        </a>
+    </div>
+
+    <script>
+        function toggleInfo(type) {
+            const detail = document.getElementById('info-detail');
+            const shipping = document.getElementById('info-shipping');
+            
+            if (type === 'detail') {
+                detail.classList.toggle('active');
+                shipping.classList.remove('active');
+                if(detail.classList.contains('active')) {
+                    setTimeout(() => detail.scrollIntoView({ behavior: 'smooth', block: 'center' }), 100);
+                }
+            } else {
+                shipping.classList.toggle('active');
+                detail.classList.remove('active');
+                if(shipping.classList.contains('active')) {
+                    setTimeout(() => shipping.scrollIntoView({ behavior: 'smooth', block: 'center' }), 100);
+                }
+            }
+        }
+
+        const faders = document.querySelectorAll('.fade-in');
+        const appearOptions = { threshold: 0.1, rootMargin: "0px 0px -50px 0px" };
+        const appearOnScroll = new IntersectionObserver(function(entries, appearOnScroll) {
+            entries.forEach(entry => {
+                if (!entry.isIntersecting) return;
+                entry.target.classList.add('visible');
+                appearOnScroll.unobserve(entry.target);
+            });
+        }, appearOptions);
+        faders.forEach(fader => appearOnScroll.observe(fader));
+    </script>
+</body>
+</html>
